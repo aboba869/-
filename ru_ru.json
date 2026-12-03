@@ -1,0 +1,19 @@
+{
+  "itemGroup.gtamod.main": "GTA Craft",
+  "item.gtamod.phone": "Телефон",
+  "item.gtamod.ammo": "Патроны",
+  "item.gtamod.rocket": "Ракета",
+  "item.gtamod.pistol": "Пистолет",
+  "item.gtamod.smg": "Пистолет-пулемёт",
+  "item.gtamod.shotgun": "Дробовик",
+  "item.gtamod.sniper": "Снайперская винтовка",
+  "item.gtamod.rpg": "Гранатомёт",
+  "item.gtamod.car_sedan": "Седан «Метро»",
+  "item.gtamod.car_sport": "Спорткар «Комета»",
+  "item.gtamod.car_pickup": "Пикап «Бизон»",
+  "item.gtamod.car_muscle": "Маслкар «Громила»",
+  "block.gtamod.casino_machine": "Игровой автомат",
+  "entity.gtamod.car": "Машина",
+  "key.gtamod.ability": "Способность персонажа",
+  "category.gtamod": "GTA Craft"
+}

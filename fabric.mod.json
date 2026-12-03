@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "gtamod",
+  "version": "${version}",
+  "name": "GTA Craft",
+  "description": "Машины, оружие, 3 персонажа, казино, кредиты, коллекторы и продажа органов.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.gtamod.GtaMod"],
+    "client": ["com.gtamod.client.GtaModClient"]
+  },
+  "mixins": [
+    { "config": "gtamod.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

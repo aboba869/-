@@ -1,0 +1,19 @@
+{
+  "itemGroup.gtamod.main": "GTA Craft",
+  "item.gtamod.phone": "Phone",
+  "item.gtamod.ammo": "Ammo",
+  "item.gtamod.rocket": "Rocket",
+  "item.gtamod.pistol": "Pistol",
+  "item.gtamod.smg": "SMG",
+  "item.gtamod.shotgun": "Shotgun",
+  "item.gtamod.sniper": "Sniper Rifle",
+  "item.gtamod.rpg": "Rocket Launcher",
+  "item.gtamod.car_sedan": "Metro Sedan",
+  "item.gtamod.car_sport": "Comet Sports Car",
+  "item.gtamod.car_pickup": "Bison Pickup",
+  "item.gtamod.car_muscle": "Brute Muscle Car",
+  "block.gtamod.casino_machine": "Slot Machine",
+  "entity.gtamod.car": "Car",
+  "key.gtamod.ability": "Character ability",
+  "category.gtamod": "GTA Craft"
+}
